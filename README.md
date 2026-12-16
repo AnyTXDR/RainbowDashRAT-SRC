@@ -1,6 +1,6 @@
 <p align="left">
   <img src="https://i.ibb.co/0pbVpng4/Rainbow-Dash-RAT.png" alt="RainbowDashRAT Logo" height="25">
-  <b style="font-size: 44px; vertical-align: middle;">    RainbowDashRAT-SRC</b>
+  <b style="font-size: 1144px; vertical-align: middle;">    RainbowDashRAT-SRC</b>
 </p>
 
 <img src="https://i.ibb.co/39wkJmCP/im67age.png" alt="RainbowDashRAT Dashboard" width="100%">
