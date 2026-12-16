@@ -1,5 +1,5 @@
 <p align="left">
-  <img src="https://i.ibb.co/0pbVpng4/Rainbow-Dash-RAT.png" alt="RainbowDashRAT Logo" height="25">
+  <img src="https://i.ibb.co/0pbVpng4/Rainbow-Dash-RAT.png" alt="RainbowDashRAT Logo" height="55">
   <b style="font-size: 1144px; vertical-align: middle;">    RainbowDashRAT-SRC</b>
 </p>
 
